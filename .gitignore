@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.xlsx
+*.xls
+*.csv
+sample_paper.txt
+*_test.py
